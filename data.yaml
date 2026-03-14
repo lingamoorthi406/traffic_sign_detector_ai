@@ -1,0 +1,49 @@
+path: D:/final_ai/dataset
+
+train: images/train
+val: images/val
+
+names:
+  0: speed_limit_20
+  1: speed_limit_30
+  2: speed_limit_50
+  3: speed_limit_60
+  4: speed_limit_70
+  5: speed_limit_80
+  6: end_speed_limit_80
+  7: speed_limit_100
+  8: speed_limit_120
+  9: no_passing
+  10: no_passing_trucks
+  11: right_of_way
+  12: priority_road
+  13: yield
+  14: stop
+  15: no_vehicles
+  16: trucks_prohibited
+  17: no_entry
+  18: danger
+  19: bend_left
+  20: bend_right
+  21: double_bend
+  22: uneven_road
+  23: slippery
+  24: road_narrow
+  25: construction
+  26: traffic_signal
+  27: pedestrian_crossing
+  28: school_crossing
+  29: bicycles_crossing
+  30: beware_ice
+  31: wild_animals
+  32: end_restrictions
+  33: turn_right
+  34: turn_left
+  35: straight_only
+  36: straight_or_right
+  37: straight_or_left
+  38: keep_right
+  39: keep_left
+  40: roundabout
+  41: end_no_passing
+  42: end_no_passing_trucks
